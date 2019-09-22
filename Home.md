@@ -13,3 +13,5 @@ This is an experimental interactive console for the learning of binary parsing m
 
 * https://forum.nim-lang.org/t/5202
 * https://github.com/zeek/binpac
+* https://annals-csis.org/Volume_13/drp/pdf/162.pdf
+
