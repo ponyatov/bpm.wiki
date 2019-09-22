@@ -12,3 +12,4 @@ wiki manual: https://github.com/ponyatov/bpm/wiki
 This is an experimental interactive console for the learning of binary parsing methods for embedded systems. The main goal is implementing the protocol and binary format parsing using format specification in BNF-like form similar to flex/bison/ANTLR/... tools.
 
 * https://forum.nim-lang.org/t/5202
+* https://github.com/zeek/binpac
